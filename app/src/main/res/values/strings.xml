@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PersonalDiary</string>
+    <string name="main_screen_title">Список заметок</string>
+    <string name="create_note_screen_title">Создать заметку</string>
+    <string name="save_note">Сохранить</string>
+    <string name="preview_note">Предосмотр</string>
+</resources>
